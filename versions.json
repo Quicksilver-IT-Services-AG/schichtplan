@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T13:12:58Z",
-  "commit": "f0bc7a4",
+  "updated_at": "2026-12-02T14:47:06Z",
+  "commit": "3b5423d",
   "containers": {
     "labortracking": {
       "digest": "sha256:8f2dbaa30103113a7230387e9a8761d22bfff6b81e94a3693244ac4ba9e0cdfc"
@@ -12,10 +12,10 @@
       "digest": "sha256:8f2b2e94253f905eaf6be10a8a9b0401120e666d2ad24451c3e7d90bb411263a"
     },
     "spv2api": {
-      "digest": "sha256:bb40455b027cc4055e7725d0986c6c5df34ddb8753409b46726f0ccdd4168486"
+      "digest": "sha256:f1ad1932c1e924a3fb08f0e94907cf15a074ca74ee5174ce574809cfa0216f2a"
     },
     "spv2ui": {
-      "digest": "sha256:a9b9ebfd597dfd781235f8636a19b2b899df664bf72aa0c7b0271833c3bcfb43"
+      "digest": "sha256:9402fcdad631fbd926f11eb2ffa05d3f007bc3edf03f7aa5161ebfc8875d543a"
     },
     "vb-tarife": {
       "digest": "sha256:2fd5b6fa4cf2f3fe5cbebd4b8031dfcff478e8f89f198268235c7b774a078b38"
