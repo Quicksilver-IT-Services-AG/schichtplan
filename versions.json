@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-07T18:39:53Z",
-  "commit": "46f6412",
+  "updated_at": "2026-12-07T19:55:39Z",
+  "commit": "de83710",
   "containers": {
     "labortracking": {
-      "digest": "sha256:eaa7b4b6623ec9aa2e8e75012c1a1e23037736294402c4348b9afa17f03ab97d"
+      "digest": "sha256:d4328f7f2dd4455818cf187c07aac62657076d83e8c533c73e066dc50da7f393"
     },
     "myveloblitz": {
       "digest": "sha256:53ad35468d7b0136f3aab182b9deb1136af9d1f666aef7419bb88711d5c0d310"
