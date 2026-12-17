@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T22:12:41Z",
-  "commit": "bedb312",
+  "updated_at": "2026-12-17T14:23:43Z",
+  "commit": "4697cef",
   "containers": {
     "labortracking": {
       "digest": "sha256:89691236e08cb2d424c00596ce9872afc7f883fe17cbef51d7991532b848e9cb"
@@ -15,7 +15,7 @@
       "digest": "sha256:8f695c46b66515932ed8740331471c7614c5817df2bdc2764e312c8921ca9758"
     },
     "spv2ui": {
-      "digest": "sha256:4fdcff1c36737fbb260530a626c04eaa7fd3daaaa8ad51d02e51e6838504425d"
+      "digest": "sha256:2fccbb446e825c98993c17824b5c8dcc8278ac920d78b75df733d040d5c9497a"
     },
     "vb-tarife": {
       "digest": "sha256:ff3ddf9c1b184c33d98dde1d9aea500384d0b8f2c9f28e5045f26d1ec430f823"
