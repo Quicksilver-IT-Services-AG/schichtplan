@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-23T10:54:53Z",
-  "commit": "07820ab",
+  "updated_at": "2026-12-23T15:36:24Z",
+  "commit": "bbe7766",
   "containers": {
     "labortracking": {
       "digest": "sha256:89691236e08cb2d424c00596ce9872afc7f883fe17cbef51d7991532b848e9cb"
     },
     "myveloblitz": {
-      "digest": "sha256:bf58503d9d4f4e9ee0e4fb9e3d34e4c15393524865dfb03a6d0ffa7894bafde2"
+      "digest": "sha256:0b472f7079e4bbc14843b2822e864d31a1f9f2fcada36203486fe43fd3ad9234"
     },
     "qsitstools": {
       "digest": "sha256:80e52c3a0166893730f3086eede4188fe417c7ae48ff070b85edbadda623f7ce"
     },
     "spv2api": {
-      "digest": "sha256:39db9c7c9a96236aff67ef6874303ba42c2f19edf890d826a91d682ea9d913d4"
+      "digest": "sha256:84026a555763c227f533286664f02782de3d8e7afc308955ffb1a4f9b71bb035"
     },
     "spv2ui": {
-      "digest": "sha256:8496d2bd33a42933d5935b062d4227ed7be931cc15ce21516de1c68b2e58b405"
+      "digest": "sha256:6688ba238fb65df2d9eb8cc972f079f2a60a9b0f2b3c908c60ff74bb8777b308"
     },
     "vb-tarife": {
       "digest": "sha256:ff3ddf9c1b184c33d98dde1d9aea500384d0b8f2c9f28e5045f26d1ec430f823"
